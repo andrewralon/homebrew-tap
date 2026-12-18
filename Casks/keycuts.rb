@@ -1,16 +1,16 @@
 cask "keycuts" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.2.1"
-  sha256 arm:   "aa94e8ed1da1f72cbeae91e86f60479e349b14c437c0117e6e91437d465df7ec",
-         intel: "488de9d378aa6e806ca77c9dc777e44d6d7d728abc88dd50ffb025420cddfb3d"
+  version "2.3.1"
+  sha256 arm:   "b750cdda47ae566d8096e425b30ab42ed32dc37f466dde5786712e835a7e0e07",
+         intel: "6b3e6bc7d606fd4e366e8db6c4881fe0f189e0da712dbcb9a9ff0de3c74de231"
 
   url "https://github.com/andrewralon/keycuts/releases/download/v#{version}/keycuts-setup-#{arch}.pkg"
   name "keycuts"
   desc "Open anything by nickname: from Terminal, or from the Run box"
   homepage "https://github.com/andrewralon/keycuts"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   pkg "keycuts-setup-#{arch}.pkg"
 
