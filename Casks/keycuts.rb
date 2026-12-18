@@ -1,9 +1,9 @@
 cask "keycuts" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.3.0"
-  sha256 arm:   "7844ddb88c52d0eb15ea56a4c8c9d503c982586ef3778827a2a7383e521d4c83",
-         intel: "d4c43a4e9e057d09f98083f6755365e41886e7bd0b7f34f14c71465c16da3466"
+  version "2.3.1"
+  sha256 arm:   "b750cdda47ae566d8096e425b30ab42ed32dc37f466dde5786712e835a7e0e07",
+         intel: "6b3e6bc7d606fd4e366e8db6c4881fe0f189e0da712dbcb9a9ff0de3c74de231"
 
   url "https://github.com/andrewralon/keycuts/releases/download/v#{version}/keycuts-setup-#{arch}.pkg"
   name "keycuts"
